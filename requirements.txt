@@ -1,0 +1,11 @@
+streamlit
+fastapi
+uvicorn[standard]
+python-multipart
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+catboost
+joblib
+matplotlib
